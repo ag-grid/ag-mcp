@@ -24,7 +24,7 @@
     "assistant",
     "llm"
   ],
-  "author": "AG Grid",
+  "author": "AG Grid <info@ag-grid.com>",
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
